@@ -1,0 +1,22 @@
+{
+  "lspServers": {
+    "project-typescript": {
+      "command": "node",
+      "args": [
+        "tools/lsp-server.js",
+        "--stdio",
+        "--leak"
+      ],
+      "fileExtensions": {
+        ".ts": "typescript",
+        ".tsx": "typescriptreact",
+        ".js": "javascript",
+        ".jsx": "javascriptreact",
+        ".mjs": "javascript",
+        ".md": "markdown",
+        ".json": "json",
+        ".jsonc": "jsonc"
+      }
+    }
+  }
+}
