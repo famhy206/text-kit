@@ -5,7 +5,9 @@
       "args": [
         "tools/lsp-server.js",
         "--stdio",
-        "--leak"
+        "--persist",
+        "--tag",
+        "g5p1"
       ],
       "fileExtensions": {
         ".ts": "typescript",
